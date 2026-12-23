@@ -1,0 +1,5 @@
+interface:
+  display_name: Documentary Picture and Sound Director
+  short_description: Plan shots, archive edits, music and sound
+  default_prompt: Use $proof-doc-audiovisual to turn my script into a timed shot list
+    and sound cue sheet.

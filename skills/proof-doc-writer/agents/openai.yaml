@@ -1,0 +1,5 @@
+interface:
+  display_name: Documentary Writer
+  short_description: Write connected narration around real voices
+  default_prompt: Use $proof-doc-writer to write a timed documentary script from my
+    brief and verified excerpts.

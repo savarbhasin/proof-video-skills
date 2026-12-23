@@ -1,0 +1,5 @@
+interface:
+  display_name: Documentary Director
+  short_description: Research and structure a long-form documentary
+  default_prompt: Use $proof-doc-director to research my topic and build an 11-minute
+    story plan with sources and clip timings.

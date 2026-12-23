@@ -1,0 +1,4 @@
+interface:
+  display_name: Documentary Builder
+  short_description: Make a long documentary the way the user likes it
+  default_prompt: Use $proof-doc-build to make a long-form documentary on my topic, starting with research and a script.
